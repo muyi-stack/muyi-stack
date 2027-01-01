@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Ayomide 👋
 
-<!--
-**muyi-stack/muyi-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Mechatronics Engineering Graduate | Aspiring AI/ML Engineer**
 
-Here are some ideas to get you started:
+I'm interested in building intelligent systems through machine learning, robotics, and software engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently working on
+- Developing practical machine learning projects.
+- Strengthening my Python and data science skills.
+- Exploring the intersection of AI, machine learning, and robotics.
+
+### Technical Skills
+- **Languages:** Python
+- **Data Science:** NumPy, Pandas, Matplotlib
+- **Machine Learning:** Scikit-learn
+- **Tools:** Git, GitHub, Jupyter Notebook
+- **Engineering:** Arduino, Embedded Systems, Robotics
+
+### Featured Project
+- [Bulldozer Price Prediction](https://github.com/muyi-stack/bulldozer-price-prediction) — An end-to-end machine learning regression project predicting bulldozer sale prices using historical auction data.
+
+### Connect
+- [LinkedIn] (linkedin.com/in/ayomide-ayeomoni-263581208)
+- [GitHub](https://github.com/muyi-stack)
