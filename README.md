@@ -20,5 +20,5 @@ I'm interested in building intelligent systems through machine learning, robotic
 - [Bulldozer Price Prediction](https://github.com/muyi-stack/bulldozer-price-prediction) — An end-to-end machine learning regression project predicting bulldozer sale prices using historical auction data.
 
 ### Connect
-- [LinkedIn](linkedin.com/in/ayomide-ayeomoni-263581208)
+- [LinkedIn](https://www.linkedin.com/in/ayomide-ayeomoni-263581208/)
 - [GitHub](https://github.com/muyi-stack)
